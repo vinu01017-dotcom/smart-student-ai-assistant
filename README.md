@@ -1,1 +1,1 @@
-It is the smart study ai assistanace used to assist for our studies like answer for all type of question 
+i want to create a project that is smart study ai assistant it is used to mkake the study efficiently
