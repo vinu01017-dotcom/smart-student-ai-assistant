@@ -1,0 +1,1 @@
+It is the smart study ai assistanace used to assist for our studies like answer for all type of question 
